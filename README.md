@@ -2,7 +2,10 @@
 
 **Hackachusetts track: Civic Services**
 
-**Live demo: https://sundai-hack.vercel.app**
+> **Note:** The live demo at https://sundai-hack.vercel.app is now offline for
+> analysis and chat. The Gemini API key was retired after the hackathon ended, so
+> the site loads but can't analyze budgets. To run it yourself, follow
+> [Run it locally](#run-it-locally) with your own `GEMINI_API_KEY`.
 
 Municipal budgets are published as long, dense PDFs that most residents can't
 realistically read. **CivicClear** turns a budget PDF into something a resident
