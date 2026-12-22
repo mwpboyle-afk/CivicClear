@@ -2,6 +2,8 @@
 
 **Hackachusetts track: Civic Services**
 
+**Demo video: https://youtu.be/rw-W8iiyzys**
+
 > **Note:** The live demo at https://sundai-hack.vercel.app is now offline for
 > analysis and chat. The Gemini API key was retired after the hackathon ended, so
 > the site loads but can't analyze budgets. To run it yourself, follow
